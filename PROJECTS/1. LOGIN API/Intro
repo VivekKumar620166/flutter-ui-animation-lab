@@ -1,0 +1,2 @@
+This is the workflow: You create a client on your server app then use the client id and secret to login to the api.
+The api will respond with an access token and token expiry date. You will need to store the access token on your client app and use it whenever you want to access the server app.
